@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28 24 184 204" width="256" height="256" fill="none" role="img" aria-label="Nexora">
+  <defs>
+    <linearGradient id="nexoraIconLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2B8CFF" />
+      <stop offset="45%" stop-color="#0043FE" />
+      <stop offset="100%" stop-color="#0A235C" />
+    </linearGradient>
+    <linearGradient id="nexoraIconRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#102A56" />
+      <stop offset="50%" stop-color="#0043FE" />
+      <stop offset="100%" stop-color="#1A75FF" />
+    </linearGradient>
+    <linearGradient id="nexoraIconDiag" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3898FF" />
+      <stop offset="50%" stop-color="#0043FE" />
+      <stop offset="100%" stop-color="#081E4A" />
+    </linearGradient>
+    <linearGradient id="nexoraCapTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D3173" />
+      <stop offset="100%" stop-color="#07193D" />
+    </linearGradient>
+    <linearGradient id="nexoraCapBase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#061636" />
+      <stop offset="65%" stop-color="#0B2A63" />
+      <stop offset="100%" stop-color="#1E78FF" />
+    </linearGradient>
+  </defs>
+
+  <g id="nexora-icon">
+    <path d="M 60,55 L 112,73 L 144,61 L 144,104 C 122,84 88,75 60,82 Z" fill="url(#nexoraCapBase)" />
+    <path d="M 112,73 L 144,61 L 144,82 L 112,73 Z" fill="#2A85FF" opacity="0.85" />
+    <polygon points="116,12 198,42 116,72 34,42" fill="url(#nexoraCapTop)" />
+    <line x1="42" y1="45" x2="42" y2="85" stroke="#0055FF" stroke-width="4.5" stroke-linecap="round" />
+    <circle cx="42" cy="88" r="4.5" fill="#0055FF" />
+    <path d="M 38,91 L 46,91 L 50,111 C 44,114 40,114 34,111 Z" fill="#0055FF" />
+    <path d="M 60,104 C 60,88 74,77 90,82 L 90,218 L 78,218 C 68,218 60,210 60,200 Z" fill="url(#nexoraIconLeft)" />
+    <path d="M 164,84 C 164,71 174,61 187,61 C 200,61 210,71 210,84 L 210,192 C 210,208 196,220 180,217 L 180,84 Z" fill="url(#nexoraIconRight)" />
+    <path d="M 60,104 C 60,87 79,77 94,88 L 204,179 C 213,187 210,205 197,213 C 187,220 173,218 164,210 L 60,122 Z" fill="url(#nexoraIconDiag)" />
+  </g>
+</svg>
